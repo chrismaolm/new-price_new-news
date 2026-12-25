@@ -1,4 +1,4 @@
-# 硅脉 · SiliconPulse
+# 硅脉 · SiliconPulse APP
 <img width="2400" height="1267" alt="siliconpulse-screenshots" src="https://github.com/user-attachments/assets/7da45c75-5ab3-4578-a40c-2f50e00d0ff1" />
 
 > 追踪美国上市 AI 与半导体核心资产：行情表现、估值指标与实时中文新闻，一屏掌握。
