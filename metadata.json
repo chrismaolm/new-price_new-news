@@ -1,0 +1,6 @@
+{
+  "name": "硅脉",
+  "description": "追踪 AI 与半导体公司股票表现、标签筛选与实时中文翻译新闻资讯。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
